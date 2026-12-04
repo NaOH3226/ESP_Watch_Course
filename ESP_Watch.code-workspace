@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {
+      "name": "ESP_Watch",
+      "path": "."
+    }
+  ],
+  "extensions": {
+    "recommendations": ["espressif.esp-idf-extension"]
+  }
+}
